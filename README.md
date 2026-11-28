@@ -2,16 +2,16 @@
 
 Automated daily tracking of chemical commodity prices and chemical company stocks.
 
-## Latest Prices (Updated: 2026-11-27)
+## Latest Prices (Updated: 2026-11-28)
 
 ### Energy Commodities
 
 | Commodity | Price | Change (24h) | Unit |
 |-----------|-------|--------------|------|
 | WTI Crude Oil | $83.08 | -0.60 (-0.72%) | $/barrel |
-| Brent Crude Oil | $90.84 | -3.77 (-3.98%) | $/barrel |
+| Brent Crude Oil | $95.44 | +0.83 (+0.88%) | $/barrel |
 | Natural Gas | $3.49 | +0.22 (+6.79%) | $/MMBtu |
-| Heating Oil | $3.68 | -0.03 (-0.74%) | $/gallon |
+| Heating Oil | $3.71 | +0.01 (+0.32%) | $/gallon |
 
 ### Chemical Company Stocks
 
@@ -24,7 +24,7 @@ Automated daily tracking of chemical commodity prices and chemical company stock
 | Linde | LIN | $532.61 | +8.00 (+1.52%) |
 | Eastman Chemical | EMN | $62.56 | +0.92 (+1.49%) |
 | Celanese | CE | $46.60 | +1.16 (+2.55%) |
-| Huntsman | HUN | $9.48 | +0.19 (+2.05%) |
+| Huntsman | HUN | $9.48 | +0.28 (+3.02%) |
 
 ## Data Sources
 

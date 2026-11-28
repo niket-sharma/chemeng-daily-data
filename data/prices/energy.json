@@ -1,42 +1,5 @@
 [
   {
-    "date": "2026-02-28",
-    "data": {
-      "wti_crude_oil": {
-        "name": "WTI Crude Oil",
-        "price": 67.02,
-        "unit": "$/barrel",
-        "change_1d": 1.81,
-        "change_pct": 2.78,
-        "source": "yfinance"
-      },
-      "brent_crude_oil": {
-        "name": "Brent Crude Oil",
-        "price": 72.48,
-        "unit": "$/barrel",
-        "change_1d": 1.73,
-        "change_pct": 2.45,
-        "source": "yfinance"
-      },
-      "natural_gas": {
-        "name": "Natural Gas",
-        "price": 2.86,
-        "unit": "$/MMBtu",
-        "change_1d": 0.03,
-        "change_pct": 1.13,
-        "source": "yfinance"
-      },
-      "heating_oil": {
-        "name": "Heating Oil",
-        "price": 2.67,
-        "unit": "$/gallon",
-        "change_1d": 0.06,
-        "change_pct": 2.24,
-        "source": "yfinance"
-      }
-    }
-  },
-  {
     "date": "2026-03-01",
     "data": {
       "wti_crude_oil": {
@@ -13492,6 +13455,43 @@
         "unit": "$/gallon",
         "change_1d": -0.03,
         "change_pct": -0.74,
+        "source": "yfinance"
+      }
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "data": {
+      "wti_crude_oil": {
+        "name": "WTI Crude Oil",
+        "price": 83.08,
+        "unit": "$/barrel",
+        "change_1d": -0.6,
+        "change_pct": -0.72,
+        "source": "yfinance"
+      },
+      "brent_crude_oil": {
+        "name": "Brent Crude Oil",
+        "price": 95.44,
+        "unit": "$/barrel",
+        "change_1d": 0.83,
+        "change_pct": 0.88,
+        "source": "yfinance"
+      },
+      "natural_gas": {
+        "name": "Natural Gas",
+        "price": 3.49,
+        "unit": "$/MMBtu",
+        "change_1d": 0.22,
+        "change_pct": 6.79,
+        "source": "yfinance"
+      },
+      "heating_oil": {
+        "name": "Heating Oil",
+        "price": 3.71,
+        "unit": "$/gallon",
+        "change_1d": 0.01,
+        "change_pct": 0.32,
         "source": "yfinance"
       }
     }
