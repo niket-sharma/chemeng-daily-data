@@ -1,66 +1,5 @@
 [
   {
-    "date": "2026-03-02",
-    "data": {
-      "DOW": {
-        "name": "Dow Inc.",
-        "price": 30.73,
-        "change_1d": 1.18,
-        "change_pct": 3.99,
-        "source": "yfinance"
-      },
-      "LYB": {
-        "name": "LyondellBasell",
-        "price": 57.52,
-        "change_1d": 1.22,
-        "change_pct": 2.17,
-        "source": "yfinance"
-      },
-      "DD": {
-        "name": "DuPont",
-        "price": 50.04,
-        "change_1d": -0.31,
-        "change_pct": -0.62,
-        "source": "yfinance"
-      },
-      "APD": {
-        "name": "Air Products",
-        "price": 275.67,
-        "change_1d": -0.56,
-        "change_pct": -0.2,
-        "source": "yfinance"
-      },
-      "LIN": {
-        "name": "Linde",
-        "price": 508.08,
-        "change_1d": 9.57,
-        "change_pct": 1.92,
-        "source": "yfinance"
-      },
-      "EMN": {
-        "name": "Eastman Chemical",
-        "price": 75.51,
-        "change_1d": 0.29,
-        "change_pct": 0.39,
-        "source": "yfinance"
-      },
-      "CE": {
-        "name": "Celanese",
-        "price": 49.94,
-        "change_1d": 0.81,
-        "change_pct": 1.65,
-        "source": "yfinance"
-      },
-      "HUN": {
-        "name": "Huntsman",
-        "price": 12.65,
-        "change_1d": 0.68,
-        "change_pct": 5.68,
-        "source": "yfinance"
-      }
-    }
-  },
-  {
     "date": "2026-03-03",
     "data": {
       "DOW": {
@@ -22260,6 +22199,67 @@
         "price": 9.33,
         "change_1d": -0.15,
         "change_pct": -1.58,
+        "source": "yfinance"
+      }
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "data": {
+      "DOW": {
+        "name": "Dow Inc.",
+        "price": 29.61,
+        "change_1d": -0.3,
+        "change_pct": -1.0,
+        "source": "yfinance"
+      },
+      "LYB": {
+        "name": "LyondellBasell",
+        "price": 56.97,
+        "change_1d": -0.41,
+        "change_pct": -0.71,
+        "source": "yfinance"
+      },
+      "DD": {
+        "name": "DuPont",
+        "price": 157.45,
+        "change_1d": 2.87,
+        "change_pct": 1.86,
+        "source": "yfinance"
+      },
+      "APD": {
+        "name": "Air Products",
+        "price": 314.77,
+        "change_1d": -3.44,
+        "change_pct": -1.08,
+        "source": "yfinance"
+      },
+      "LIN": {
+        "name": "Linde",
+        "price": 523.75,
+        "change_1d": -6.59,
+        "change_pct": -1.24,
+        "source": "yfinance"
+      },
+      "EMN": {
+        "name": "Eastman Chemical",
+        "price": 60.95,
+        "change_1d": -0.98,
+        "change_pct": -1.58,
+        "source": "yfinance"
+      },
+      "CE": {
+        "name": "Celanese",
+        "price": 46.68,
+        "change_1d": -0.77,
+        "change_pct": -1.62,
+        "source": "yfinance"
+      },
+      "HUN": {
+        "name": "Huntsman",
+        "price": 9.33,
+        "change_1d": 0.0,
+        "change_pct": 0.0,
         "source": "yfinance"
       }
     }
