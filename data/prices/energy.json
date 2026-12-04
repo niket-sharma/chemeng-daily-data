@@ -4,43 +4,6 @@
     "data": {
       "wti_crude_oil": {
         "name": "WTI Crude Oil",
-        "price": 72.69,
-        "unit": "$/barrel",
-        "change_1d": 0.0,
-        "change_pct": 0.0,
-        "source": "yfinance"
-      },
-      "brent_crude_oil": {
-        "name": "Brent Crude Oil",
-        "price": 79.74,
-        "unit": "$/barrel",
-        "change_1d": 0.0,
-        "change_pct": 0.0,
-        "source": "yfinance"
-      },
-      "natural_gas": {
-        "name": "Natural Gas",
-        "price": 3.03,
-        "unit": "$/MMBtu",
-        "change_1d": 0.0,
-        "change_pct": 0.0,
-        "source": "yfinance"
-      },
-      "heating_oil": {
-        "name": "Heating Oil",
-        "price": 2.76,
-        "unit": "$/gallon",
-        "change_1d": 0.0,
-        "change_pct": 0.0,
-        "source": "yfinance"
-      }
-    }
-  },
-  {
-    "date": "2026-03-03",
-    "data": {
-      "wti_crude_oil": {
-        "name": "WTI Crude Oil",
         "price": 76.89,
         "unit": "$/barrel",
         "change_1d": 5.66,
@@ -13492,6 +13455,43 @@
         "unit": "$/gallon",
         "change_1d": -0.12,
         "change_pct": -3.08,
+        "source": "yfinance"
+      }
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "data": {
+      "wti_crude_oil": {
+        "name": "WTI Crude Oil",
+        "price": 83.03,
+        "unit": "$/barrel",
+        "change_1d": -1.33,
+        "change_pct": -1.58,
+        "source": "yfinance"
+      },
+      "brent_crude_oil": {
+        "name": "Brent Crude Oil",
+        "price": 91.47,
+        "unit": "$/barrel",
+        "change_1d": -1.47,
+        "change_pct": -1.58,
+        "source": "yfinance"
+      },
+      "natural_gas": {
+        "name": "Natural Gas",
+        "price": 3.56,
+        "unit": "$/MMBtu",
+        "change_1d": -0.1,
+        "change_pct": -2.79,
+        "source": "yfinance"
+      },
+      "heating_oil": {
+        "name": "Heating Oil",
+        "price": 3.46,
+        "unit": "$/gallon",
+        "change_1d": -0.13,
+        "change_pct": -3.74,
         "source": "yfinance"
       }
     }
