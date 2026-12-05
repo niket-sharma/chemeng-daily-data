@@ -2,16 +2,16 @@
 
 Automated daily tracking of chemical commodity prices and chemical company stocks.
 
-## Latest Prices (Updated: 2026-12-04)
+## Latest Prices (Updated: 2026-12-05)
 
 ### Energy Commodities
 
 | Commodity | Price | Change (24h) | Unit |
 |-----------|-------|--------------|------|
-| WTI Crude Oil | $83.03 | -1.33 (-1.58%) | $/barrel |
-| Brent Crude Oil | $91.47 | -1.47 (-1.58%) | $/barrel |
-| Natural Gas | $3.56 | -0.10 (-2.79%) | $/MMBtu |
-| Heating Oil | $3.46 | -0.13 (-3.74%) | $/gallon |
+| WTI Crude Oil | $83.15 | -1.21 (-1.43%) | $/barrel |
+| Brent Crude Oil | $91.63 | -1.31 (-1.41%) | $/barrel |
+| Natural Gas | $3.58 | -0.07 (-2.05%) | $/MMBtu |
+| Heating Oil | $3.46 | -0.13 (-3.62%) | $/gallon |
 
 ### Chemical Company Stocks
 
