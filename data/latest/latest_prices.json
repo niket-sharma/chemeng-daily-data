@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-13",
-  "timestamp": "2026-12-13T05:25:36.044533",
+  "date": "2026-12-14",
+  "timestamp": "2026-12-14T04:42:09.838689",
   "energy": {
     "wti_crude_oil": {
       "name": "WTI Crude Oil",
-      "price": 77.2,
+      "price": 77.89,
       "unit": "$/barrel",
-      "change_1d": 0.0,
-      "change_pct": 0.0,
+      "change_1d": 0.69,
+      "change_pct": 0.89,
       "source": "yfinance"
     },
     "brent_crude_oil": {
       "name": "Brent Crude Oil",
-      "price": 83.04,
+      "price": 83.85,
       "unit": "$/barrel",
-      "change_1d": 0.0,
-      "change_pct": 0.0,
+      "change_1d": -0.92,
+      "change_pct": -1.09,
       "source": "yfinance"
     },
     "natural_gas": {
       "name": "Natural Gas",
-      "price": 3.97,
+      "price": 3.91,
       "unit": "$/MMBtu",
-      "change_1d": 0.0,
-      "change_pct": 0.0,
+      "change_1d": -0.06,
+      "change_pct": -1.44,
       "source": "yfinance"
     },
     "heating_oil": {
       "name": "Heating Oil",
-      "price": 3.22,
+      "price": 3.25,
       "unit": "$/gallon",
-      "change_1d": 0.0,
-      "change_pct": 0.0,
+      "change_1d": 0.03,
+      "change_pct": 0.91,
       "source": "yfinance"
     }
   },
