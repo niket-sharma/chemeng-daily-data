@@ -1,95 +1,95 @@
 {
   "date": "2026-12-23",
-  "timestamp": "2026-12-23T00:00:03.333165",
+  "timestamp": "2026-12-23T19:44:23.769292",
   "energy": {
     "wti_crude_oil": {
       "name": "WTI Crude Oil",
-      "price": 84.34,
+      "price": 81.3,
       "unit": "$/barrel",
-      "change_1d": 0.0,
-      "change_pct": 0.0,
+      "change_1d": -3.04,
+      "change_pct": -3.6,
       "source": "yfinance"
     },
     "brent_crude_oil": {
       "name": "Brent Crude Oil",
-      "price": 93.9,
+      "price": 88.41,
       "unit": "$/barrel",
-      "change_1d": 0.0,
-      "change_pct": 0.0,
+      "change_1d": -5.49,
+      "change_pct": -5.85,
       "source": "yfinance"
     },
     "natural_gas": {
       "name": "Natural Gas",
-      "price": 3.58,
+      "price": 3.18,
       "unit": "$/MMBtu",
-      "change_1d": 0.0,
-      "change_pct": 0.0,
+      "change_1d": -0.4,
+      "change_pct": -11.2,
       "source": "yfinance"
     },
     "heating_oil": {
       "name": "Heating Oil",
-      "price": 3.42,
+      "price": 3.29,
       "unit": "$/gallon",
-      "change_1d": 0.0,
-      "change_pct": 0.0,
+      "change_1d": -0.13,
+      "change_pct": -3.87,
       "source": "yfinance"
     }
   },
   "stocks": {
     "DOW": {
       "name": "Dow Inc.",
-      "price": NaN,
-      "change_1d": NaN,
-      "change_pct": NaN,
+      "price": 25.77,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
       "source": "yfinance"
     },
     "LYB": {
       "name": "LyondellBasell",
-      "price": NaN,
-      "change_1d": NaN,
-      "change_pct": NaN,
+      "price": 46.88,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
       "source": "yfinance"
     },
     "DD": {
       "name": "DuPont",
-      "price": NaN,
-      "change_1d": NaN,
-      "change_pct": NaN,
+      "price": 150.9,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
       "source": "yfinance"
     },
     "APD": {
       "name": "Air Products",
-      "price": NaN,
-      "change_1d": NaN,
-      "change_pct": NaN,
+      "price": 293.06,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
       "source": "yfinance"
     },
     "LIN": {
       "name": "Linde",
-      "price": NaN,
-      "change_1d": NaN,
-      "change_pct": NaN,
+      "price": 503.98,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
       "source": "yfinance"
     },
     "EMN": {
       "name": "Eastman Chemical",
-      "price": NaN,
-      "change_1d": NaN,
-      "change_pct": NaN,
+      "price": 55.66,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
       "source": "yfinance"
     },
     "CE": {
       "name": "Celanese",
-      "price": NaN,
-      "change_1d": NaN,
-      "change_pct": NaN,
+      "price": 44.84,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
       "source": "yfinance"
     },
     "HUN": {
       "name": "Huntsman",
-      "price": NaN,
-      "change_1d": NaN,
-      "change_pct": NaN,
+      "price": 8.0,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
       "source": "yfinance"
     }
   },
