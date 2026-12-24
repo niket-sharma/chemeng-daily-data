@@ -2,29 +2,29 @@
 
 Automated daily tracking of chemical commodity prices and chemical company stocks.
 
-## Latest Prices (Updated: 2026-12-23)
+## Latest Prices (Updated: 2026-12-24)
 
 ### Energy Commodities
 
 | Commodity | Price | Change (24h) | Unit |
 |-----------|-------|--------------|------|
-| WTI Crude Oil | $81.30 | -3.04 (-3.60%) | $/barrel |
-| Brent Crude Oil | $88.41 | -5.49 (-5.85%) | $/barrel |
-| Natural Gas | $3.18 | -0.40 (-11.20%) | $/MMBtu |
-| Heating Oil | $3.29 | -0.13 (-3.87%) | $/gallon |
+| WTI Crude Oil | $80.84 | -3.50 (-4.15%) | $/barrel |
+| Brent Crude Oil | $87.79 | -6.11 (-6.51%) | $/barrel |
+| Natural Gas | $3.15 | -0.42 (-11.87%) | $/MMBtu |
+| Heating Oil | $3.29 | -0.13 (-3.74%) | $/gallon |
 
 ### Chemical Company Stocks
 
 | Company | Ticker | Price | Change (24h) |
 |---------|--------|-------|--------------|
-| Dow Inc. | DOW | $25.77 | +0.00 (+0.00%) |
-| LyondellBasell | LYB | $46.88 | +0.00 (+0.00%) |
-| DuPont | DD | $150.90 | +0.00 (+0.00%) |
-| Air Products | APD | $293.06 | +0.00 (+0.00%) |
-| Linde | LIN | $503.98 | +0.00 (+0.00%) |
-| Eastman Chemical | EMN | $55.66 | +0.00 (+0.00%) |
-| Celanese | CE | $44.84 | +0.00 (+0.00%) |
-| Huntsman | HUN | $8.00 | +0.00 (+0.00%) |
+| Dow Inc. | DOW | $nan | +nan (+nan%) |
+| LyondellBasell | LYB | $46.80 | -0.49 (-1.04%) |
+| DuPont | DD | $151.11 | +0.73 (+0.49%) |
+| Air Products | APD | $293.48 | +0.10 (+0.03%) |
+| Linde | LIN | $504.70 | +2.14 (+0.43%) |
+| Eastman Chemical | EMN | $55.70 | -0.10 (-0.18%) |
+| Celanese | CE | $44.73 | +1.15 (+2.64%) |
+| Huntsman | HUN | $7.93 | +0.00 (+0.00%) |
 
 ## Data Sources
 

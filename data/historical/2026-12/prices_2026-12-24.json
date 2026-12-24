@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-24",
+  "timestamp": "2026-12-24T00:00:02.788036",
+  "energy": {
+    "wti_crude_oil": {
+      "name": "WTI Crude Oil",
+      "price": 80.84,
+      "unit": "$/barrel",
+      "change_1d": -3.5,
+      "change_pct": -4.15,
+      "source": "yfinance"
+    },
+    "brent_crude_oil": {
+      "name": "Brent Crude Oil",
+      "price": 87.79,
+      "unit": "$/barrel",
+      "change_1d": -6.11,
+      "change_pct": -6.51,
+      "source": "yfinance"
+    },
+    "natural_gas": {
+      "name": "Natural Gas",
+      "price": 3.15,
+      "unit": "$/MMBtu",
+      "change_1d": -0.42,
+      "change_pct": -11.87,
+      "source": "yfinance"
+    },
+    "heating_oil": {
+      "name": "Heating Oil",
+      "price": 3.29,
+      "unit": "$/gallon",
+      "change_1d": -0.13,
+      "change_pct": -3.74,
+      "source": "yfinance"
+    }
+  },
+  "stocks": {
+    "DOW": {
+      "name": "Dow Inc.",
+      "price": NaN,
+      "change_1d": NaN,
+      "change_pct": NaN,
+      "source": "yfinance"
+    },
+    "LYB": {
+      "name": "LyondellBasell",
+      "price": 46.8,
+      "change_1d": -0.49,
+      "change_pct": -1.04,
+      "source": "yfinance"
+    },
+    "DD": {
+      "name": "DuPont",
+      "price": 151.11,
+      "change_1d": 0.73,
+      "change_pct": 0.49,
+      "source": "yfinance"
+    },
+    "APD": {
+      "name": "Air Products",
+      "price": 293.48,
+      "change_1d": 0.1,
+      "change_pct": 0.03,
+      "source": "yfinance"
+    },
+    "LIN": {
+      "name": "Linde",
+      "price": 504.7,
+      "change_1d": 2.14,
+      "change_pct": 0.43,
+      "source": "yfinance"
+    },
+    "EMN": {
+      "name": "Eastman Chemical",
+      "price": 55.7,
+      "change_1d": -0.1,
+      "change_pct": -0.18,
+      "source": "yfinance"
+    },
+    "CE": {
+      "name": "Celanese",
+      "price": 44.73,
+      "change_1d": 1.15,
+      "change_pct": 2.64,
+      "source": "yfinance"
+    },
+    "HUN": {
+      "name": "Huntsman",
+      "price": 7.93,
+      "change_1d": 0.0,
+      "change_pct": 0.0,
+      "source": "yfinance"
+    }
+  },
+  "fred": {}
+}
