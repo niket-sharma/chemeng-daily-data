@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "timestamp": "2026-12-27T00:00:03.132384",
+  "timestamp": "2026-12-27T18:38:15.081937",
   "energy": {
     "wti_crude_oil": {
       "name": "WTI Crude Oil",
@@ -12,7 +12,7 @@
     },
     "brent_crude_oil": {
       "name": "Brent Crude Oil",
-      "price": 87.94,
+      "price": 88.22,
       "unit": "$/barrel",
       "change_1d": 0.0,
       "change_pct": 0.0,
