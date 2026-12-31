@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-30",
-  "timestamp": "2026-12-30T23:49:11.363417",
+  "date": "2026-12-31",
+  "timestamp": "2026-12-31T20:44:23.482447",
   "energy": {},
   "stocks": {
     "DOW": {
       "name": "Dow Inc.",
-      "price": 26.21,
-      "change_1d": -0.71,
-      "change_pct": -2.64,
+      "price": 26.42,
+      "change_1d": 0.21,
+      "change_pct": 0.78,
       "source": "yfinance"
     },
     "LYB": {
       "name": "LyondellBasell",
-      "price": 46.95,
-      "change_1d": -1.46,
-      "change_pct": -3.02,
+      "price": 47.49,
+      "change_1d": 0.54,
+      "change_pct": 1.15,
       "source": "yfinance"
     },
     "DD": {
       "name": "DuPont",
-      "price": 151.81,
-      "change_1d": -1.31,
-      "change_pct": -0.86,
+      "price": 150.02,
+      "change_1d": -1.79,
+      "change_pct": -1.18,
       "source": "yfinance"
     },
     "APD": {
       "name": "Air Products",
-      "price": 293.59,
-      "change_1d": -3.48,
-      "change_pct": -1.17,
+      "price": 288.47,
+      "change_1d": -5.12,
+      "change_pct": -1.74,
       "source": "yfinance"
     },
     "LIN": {
       "name": "Linde",
-      "price": 506.27,
-      "change_1d": -5.69,
-      "change_pct": -1.11,
+      "price": 498.86,
+      "change_1d": -7.4,
+      "change_pct": -1.46,
       "source": "yfinance"
     },
     "EMN": {
       "name": "Eastman Chemical",
-      "price": 55.77,
-      "change_1d": -1.02,
-      "change_pct": -1.8,
+      "price": 55.24,
+      "change_1d": -0.53,
+      "change_pct": -0.95,
       "source": "yfinance"
     },
     "CE": {
       "name": "Celanese",
-      "price": 43.79,
-      "change_1d": -0.82,
-      "change_pct": -1.84,
+      "price": 44.03,
+      "change_1d": 0.24,
+      "change_pct": 0.55,
       "source": "yfinance"
     },
     "HUN": {
       "name": "Huntsman",
-      "price": 7.59,
-      "change_1d": -0.62,
-      "change_pct": -7.55,
+      "price": 7.99,
+      "change_1d": 0.4,
+      "change_pct": 5.34,
       "source": "yfinance"
     }
   },

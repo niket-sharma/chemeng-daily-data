@@ -2,7 +2,7 @@
 
 Automated daily tracking of chemical commodity prices and chemical company stocks.
 
-## Latest Prices (Updated: 2026-12-30)
+## Latest Prices (Updated: 2026-12-31)
 
 ### Energy Commodities
 
@@ -14,14 +14,14 @@ Automated daily tracking of chemical commodity prices and chemical company stock
 
 | Company | Ticker | Price | Change (24h) |
 |---------|--------|-------|--------------|
-| Dow Inc. | DOW | $26.21 | -0.71 (-2.64%) |
-| LyondellBasell | LYB | $46.95 | -1.46 (-3.02%) |
-| DuPont | DD | $151.81 | -1.31 (-0.86%) |
-| Air Products | APD | $293.59 | -3.48 (-1.17%) |
-| Linde | LIN | $506.27 | -5.69 (-1.11%) |
-| Eastman Chemical | EMN | $55.77 | -1.02 (-1.80%) |
-| Celanese | CE | $43.79 | -0.82 (-1.84%) |
-| Huntsman | HUN | $7.59 | -0.62 (-7.55%) |
+| Dow Inc. | DOW | $26.42 | +0.21 (+0.78%) |
+| LyondellBasell | LYB | $47.49 | +0.54 (+1.15%) |
+| DuPont | DD | $150.02 | -1.79 (-1.18%) |
+| Air Products | APD | $288.47 | -5.12 (-1.74%) |
+| Linde | LIN | $498.86 | -7.40 (-1.46%) |
+| Eastman Chemical | EMN | $55.24 | -0.53 (-0.95%) |
+| Celanese | CE | $44.03 | +0.24 (+0.55%) |
+| Huntsman | HUN | $7.99 | +0.40 (+5.34%) |
 
 ## Data Sources
 
